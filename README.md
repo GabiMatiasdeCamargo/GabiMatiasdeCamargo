@@ -46,10 +46,6 @@
 
 <br/><br/>
 
-<b>Por onde começar</b><br/>
-<a href="#-próximos-passos">Próximos passos</a> · <a href="#-tecnologias">Tecnologias</a> · <a href="#-projetos">Projetos</a> · <a href="#-vamos-conversar">Contato</a>
-
-<br/><br/>
 
 ✦ ✦ ✦
 
